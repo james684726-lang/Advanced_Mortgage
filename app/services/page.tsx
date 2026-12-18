@@ -5,6 +5,7 @@ export const metadata = { title: "Services" };
 export default function ServicesPage() {
   return (
     <main className="pt-36">
+<<<<<<< HEAD
         comming soon 
       {/* <section className="mx-auto max-w-7xl px-5 pb-24 lg:px-8 lg:pb-32">
         <p className="font-mono text-xs uppercase tracking-[.25em] text-primary">
@@ -32,6 +33,9 @@ export default function ServicesPage() {
           ))}
         </div>
       </section> */}
+=======
+        ---comming soon--- 
+>>>>>>> 875f0b8 (fix code)
     </main>
   );
 }
