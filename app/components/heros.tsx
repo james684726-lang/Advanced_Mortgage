@@ -1,10 +1,9 @@
 import Image from "next/image";
 import Link from "next/link";
 
-
 function Heros() {
   return (
-    <section className="relative border rounded-xl bg-gradient-to-r from-[#6507E9] to-[#6507E9] py-10">
+    <section className="relative border rounded-xl bg-gradient-to-r from-[#0066B1] to-[#0066B1] py-10">
       <div className="absolute inset-0 z-0">
         <Image
           src="/img/mb.png"
@@ -12,7 +11,7 @@ function Heros() {
           fill
           className="object-cover rounded-2xl"
         />
-        <div className="absolute rounded-2xl inset-0 bg-gradient-to-r from-[#6507E9]/85 to-[#6507E9]/85" />
+        <div className="absolute rounded-2xl inset-0 bg-gradient-to-r from-[#0066B1]/85 to-[#0066B1]/85" />
       </div>
       <div className="relative z-10 mx-auto max-w-7xl px-5 py-16 lg:px-8 lg:py-24">
         <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-2 lg:gap-16">
@@ -33,7 +32,7 @@ function Heros() {
             <div className="mt-9 flex flex-wrap items-center gap-6">
               <Link href="/loan-programs">
                 {" "}
-                <button className="rounded-md bg-[#4d00b8] px-8 py-4 text-sm font-bold uppercase tracking-wide text-white shadow-lg transition-all hover:scale-105 hover:bg-[#6507E9]/90">
+                <button className="rounded-md bg-[#4d00b8] px-8 py-4 text-sm font-bold uppercase tracking-wide text-white shadow-lg transition-all hover:scale-105 hover:bg-[#0066B1]/90">
                   View Loan Types
                 </button>
               </Link>

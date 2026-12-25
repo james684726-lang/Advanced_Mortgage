@@ -1,34 +1,40 @@
 import Link from "next/link";
-import { 
-  Shield, 
-  Mail, 
-  Phone, 
-  FileText, 
-  Users, 
-  Lock, 
-  Bell, 
-  Share2, 
+import {
+  Shield,
+  Mail,
+  Phone,
+  FileText,
+  Users,
+  Lock,
+  Bell,
+  Share2,
   Eye,
   ArrowUpRight,
-  CheckCircle
+  CheckCircle,
 } from "lucide-react";
 
 export const metadata = {
   title: "Privacy Policy | Advanced Mortgage LLC",
-  description: "Learn how Advanced Mortgage LLC collects, uses, and protects your personal information. Your privacy matters to us.",
+  description:
+    "Learn how Advanced Mortgage LLC collects, uses, and protects your personal information. Your privacy matters to us.",
 };
 
 const sections = [
   {
     icon: Shield,
     title: "Introduction",
-    content: `At Advanced Mortgage LLC, your privacy is important to us. This Privacy Policy outlines how we collect, use, and protect your personal information, including any SMS disclosures as required by law. By using our website or services, you consent to the practices described in this policy.`
+    content: `At Advanced Mortgage LLC, your privacy is important to us. This Privacy Policy outlines how we collect, use, and protect your personal information, including any SMS disclosures as required by law. By using our website or services, you consent to the practices described in this policy.`,
   },
   {
     icon: FileText,
     title: "Information We Collect",
     content: `We may collect personal information when you visit our website, fill out forms, or communicate with us. This may include:`,
-    list: ["Name", "Email address", "Phone number", "Any additional information provided through web forms"]
+    list: [
+      "Name",
+      "Email address",
+      "Phone number",
+      "Any additional information provided through web forms",
+    ],
   },
   {
     icon: Bell,
@@ -37,9 +43,9 @@ const sections = [
     list: [
       "To provide and improve our services",
       "To contact you regarding your inquiries or transactions",
-      "To send SMS messages for updates, notifications, or marketing purposes (if consent is given)"
+      "To send SMS messages for updates, notifications, or marketing purposes (if consent is given)",
     ],
-    note: "By providing your phone number and submitting forms on our website, you are consenting to receive SMS text messages from Advanced Mortgage LLC. Message frequency may vary."
+    note: "By providing your phone number and submitting forms on our website, you are consenting to receive SMS text messages from Advanced Mortgage LLC. Message frequency may vary.",
   },
   {
     icon: Mail,
@@ -51,13 +57,13 @@ const sections = [
       "Message Frequency: Message frequency depends on your activity.",
       'Opt-Out Instructions: Reply "STOP" to any text message to unsubscribe from future messaging.',
       'Help Information: Reply "HELP" to receive more information.',
-      "Rates: Message and data rates may apply based on your mobile carrier."
-    ]
+      "Rates: Message and data rates may apply based on your mobile carrier.",
+    ],
   },
   {
     icon: Share2,
     title: "Third-Party Sharing",
-    content: `We do not share your data with third parties for marketing or promotional purposes. If any data is shared with third parties, it will exclude text messaging opt-in data and consent. Text messaging opt-in data is not shared with third parties under any circumstances.`
+    content: `We do not share your data with third parties for marketing or promotional purposes. If any data is shared with third parties, it will exclude text messaging opt-in data and consent. Text messaging opt-in data is not shared with third parties under any circumstances.`,
   },
   {
     icon: Eye,
@@ -67,42 +73,42 @@ const sections = [
       "Access and request a copy of your personal data.",
       "Opt-out of SMS messaging at any time.",
       "Request corrections to your personal information.",
-      "Request deletion of your personal data where legally permissible."
-    ]
+      "Request deletion of your personal data where legally permissible.",
+    ],
   },
   {
     icon: Lock,
     title: "Data Security",
-    content: `We implement robust security measures to protect your personal information from unauthorized access, alteration, disclosure, or destruction.`
+    content: `We implement robust security measures to protect your personal information from unauthorized access, alteration, disclosure, or destruction.`,
   },
   {
     icon: FileText,
     title: "Privacy Policy Updates",
-    content: `This policy may be updated periodically to reflect changes in our practices or legal requirements. The latest version will always be available on our website.`
+    content: `This policy may be updated periodically to reflect changes in our practices or legal requirements. The latest version will always be available on our website.`,
   },
   {
     icon: Users,
     title: "Contact Information",
     content: `If you have any questions or concerns about this Privacy Policy, please contact us at:`,
-    contact: true
+    contact: true,
   },
   {
     icon: CheckCircle,
     title: "Consent",
-    content: `By using our website and services, you acknowledge that you have read and understood this Privacy Policy and agree to its terms.`
+    content: `By using our website and services, you acknowledge that you have read and understood this Privacy Policy and agree to its terms.`,
   },
   {
     icon: Shield,
     title: "Privacy Policy Accessibility",
-    content: `Our Privacy Policy is accessible via the link on any form requiring personal information or phone number submission.`
-  }
+    content: `Our Privacy Policy is accessible via the link on any form requiring personal information or phone number submission.`,
+  },
 ];
 
 export default function PrivacyPolicyPage() {
   return (
     <main className="pt-16 overflow-x-hidden rounded-2xl">
       {/* Hero Section */}
-      <section className="relative rounded-2xl bg-gradient-to-r from-[#6507E9] to-[#33007a] py-16 lg:py-24">
+      <section className="relative rounded-2xl bg-gradient-to-r from-[#0066B1] to-[#33007a] py-16 lg:py-24">
         <div className="absolute inset-0 opacity-10">
           <div className="absolute inset-0 bg-grid-pattern" />
         </div>
@@ -118,7 +124,12 @@ export default function PrivacyPolicyPage() {
             Learn how we collect, use, and protect your personal information.
           </p>
           <p className="mt-2 text-sm text-white/60">
-            Last updated: {new Date().toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })}
+            Last updated:{" "}
+            {new Date().toLocaleDateString("en-US", {
+              year: "numeric",
+              month: "long",
+              day: "numeric",
+            })}
           </p>
         </div>
       </section>
@@ -141,7 +152,7 @@ export default function PrivacyPolicyPage() {
                   </h2>
                   <div className="mt-3 space-y-3 text-sm leading-relaxed text-muted-foreground">
                     <p>{section.content}</p>
-                    
+
                     {section.list && (
                       <ul className="mt-3 space-y-2">
                         {section.list.map((item, idx) => (

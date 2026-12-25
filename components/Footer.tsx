@@ -5,7 +5,7 @@ import Image from "next/image";
 
 export function Footer() {
   return (
-    <footer className="border-t rounded-xl border-border bg-[#6507E9] text-white">
+    <footer className="border-t rounded-xl border-border bg-[#0066B1] text-white">
       <div className="mx-auto grid max-w-7xl gap-12 px-5 py-16 lg:grid-cols-[1.5fr_1fr_1fr_1fr] lg:px-8">
         <div>
           <Link
@@ -18,7 +18,7 @@ export function Footer() {
                 alt="Advanced Mortgage LLC A3D"
                 width={160}
                 height={160}
-                className="h-full w-full object-cover"
+                className="h-full w-full object-cover bg-white"
               />
             </div>
           </Link>
@@ -30,16 +30,16 @@ export function Footer() {
         <div>
           <h3 className="mb-5 text-sm font-semibold">Explore</h3>
           <div className="flex flex-col gap-3 text-sm text-white">
-            <Link href="/about" className="">
+            <Link href="/about" className="hover:text-black">
               About
             </Link>
-            <Link href="/services" className="">
-              Services
+            <Link href="/privacy-policy" className="hover:text-black">
+              Privacy Policy
             </Link>
-            <Link href="/loan-programs" className="">
+            <Link href="/loan-programs" className="hover:text-black">
               Loan Programs
             </Link>
-            <Link href="/contact" className="">
+            <Link href="/contact" className="hover:text-black">
               Contact
             </Link>
           </div>
@@ -51,7 +51,7 @@ export function Footer() {
               <Link
                 key={s.slug}
                 href={`/loan-programs/${s.slug}`}
-                className="hover:text-primary"
+                className="hover:text-black"
               >
                 {s.name}
               </Link>
@@ -140,7 +140,7 @@ export function Footer() {
         </div>
       </div>
       <div className="mx-auto flex max-w-7xl flex-col gap-3 border-t border-border px-5 py-6 text-xs text-white sm:flex-row sm:items-center sm:justify-between lg:px-8">
-        <span>© 2026 Northstar Studio. All rights reserved.</span>
+        <span>© Northstar Studio. All rights reserved.</span>
         <span>
           Built for what&apos;s next{" "}
           <ArrowUpRight className="ml-1 inline size-3 text-primary" />

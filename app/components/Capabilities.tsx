@@ -22,7 +22,7 @@ function Capabilities() {
               href="/services"
               className="group text-sm font-semibold text-primary"
             >
-              View all services{" "}
+               Privacy Policy{" "}
               <ArrowUpRight className="ml-1 inline size-4 transition-transform group-hover:translate-x-1 group-hover:-translate-y-1" />
             </Link>
           </div>

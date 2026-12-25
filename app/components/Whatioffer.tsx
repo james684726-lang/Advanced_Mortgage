@@ -130,9 +130,7 @@ const Whatioffer = () => {
 
       {/* ── Portfolio Carousel ── */}
       <div className="bg-card rounded-2xl shadow-xl border border-border p-8 mb-12">
-        <h3 className="text-2xl font-bold text-foreground mb-6 text-center">
-          What <span className="text-primary">We Offer</span>
-        </h3>
+       
         <div className="relative overflow-hidden rounded-xl">
           <div
             className="flex transition-all duration-500 ease-in-out"
@@ -170,7 +168,7 @@ const Whatioffer = () => {
 
                   {/* RIGHT SIDE: Image */}
                   <div className="relative w-full aspect-[3/4] md:aspect-square flex items-center justify-center mt-6 md:mt-0">
-                    <div className="absolute inset-0 bg-[#6507E9] rounded-3xl md:rounded-[40px] transform md:rotate-[-3deg] scale-105 z-0" />
+                    <div className="absolute inset-0 bg-[#0066B1] rounded-3xl md:rounded-[40px] transform md:rotate-[-3deg] scale-105 z-0" />
                     <div className="relative z-10 w-full h-full rounded-2xl overflow-hidden shadow-xl">
                       <img
                         src={slide.image || "/path/to/default-image.jpg"}

@@ -1,9 +1,9 @@
-import Image from 'next/image'
-import Link from 'next/link'
-import { Button } from '@/components/Button'
-import { Phone, Mail, MapPin } from 'lucide-react'
-import { Hero } from '@/components/Hero'
-import LoanPrograms from "../components/LoanPrograms"
+import Image from "next/image";
+import Link from "next/link";
+import { Button } from "@/components/Button";
+import { Phone, Mail, MapPin } from "lucide-react";
+import { Hero } from "@/components/Hero";
+import LoanPrograms from "../components/LoanPrograms";
 // import LoanPrograms from '@/components/LoanPrograms'
 import {
   Home,
@@ -14,50 +14,50 @@ import {
   Building2,
   Landmark,
   ArrowUpRight,
-} from 'lucide-react'
+} from "lucide-react";
 
-export const metadata = { title: 'About Us | Advanced Mortgage LLC' }
+export const metadata = { title: "About Us | Advanced Mortgage LLC" };
 
 const teamMembers = [
   {
-    name: 'Charles M. Bucklin',
-    title: 'President',
-    email: 'charlie@advancedmortgagellc.com',
-    phone: '202.702.4861',
-    phone2: '941.223.2125',
-    nmls: 'NMLS ID: 460665',
-    image: '/img/c.png',
-    bio: 'Charles M. Bucklin was born in Washington DC, raised in Rockville, MD, and has been a member of the Sarasota community since 2020. As an active member in his community, he loves to help people with their financial goals. Being President of Advanced Mortgage LLC has placed him in the position of doing just that. Starting in the mortgage business in 2005 has made Mr. Bucklin extremely knowledgeable in all areas and programs in the mortgage business. Since opening Advanced Mortgage LLC, Mr. Bucklin has earned many awards and is now licensed in PA, CO, DC, FL, MD, VA, and WV. Mr. Bucklin enjoys spending time with his family, travelling, and being outdoors.',
+    name: "Charles M. Bucklin",
+    title: "President",
+    email: "charlie@advancedmortgagellc.com",
+    phone: "202.702.4861",
+    phone2: "941.223.2125",
+    nmls: "NMLS ID: 460665",
+    image: "/img/c.png",
+    bio: "Charles M. Bucklin was born in Washington DC, raised in Rockville, MD, and has been a member of the Sarasota community since 2020. As an active member in his community, he loves to help people with their financial goals. Being President of Advanced Mortgage LLC has placed him in the position of doing just that. Starting in the mortgage business in 2005 has made Mr. Bucklin extremely knowledgeable in all areas and programs in the mortgage business. Since opening Advanced Mortgage LLC, Mr. Bucklin has earned many awards and is now licensed in PA, CO, DC, FL, MD, VA, and WV. Mr. Bucklin enjoys spending time with his family, travelling, and being outdoors.",
   },
   {
-    name: 'Ernest M. Jones III',
-    title: 'Sr. Loan Advisor',
-    email: 'ernest@advancedmortgagellc.com',
-    phone: '703.587.6252',
-    phone2: '941.310.1414',
-    nmls: 'NMLS ID: 2399525',
-    image: '/img/eb.jpg',
-    bio: 'Ernest M. Jones III is a Senior Loan Advisor with extensive experience in the mortgage industry. He is dedicated to helping clients navigate the complexities of home financing with personalized guidance and expert advice.',
+    name: "Ernest M. Jones III",
+    title: "Sr. Loan Advisor",
+    email: "ernest@advancedmortgagellc.com",
+    phone: "703.587.6252",
+    phone2: "941.310.1414",
+    nmls: "NMLS ID: 2399525",
+    image: "/img/eb.jpg",
+    bio: "Ernest M. Jones III is a Senior Loan Advisor with extensive experience in the mortgage industry. He is dedicated to helping clients navigate the complexities of home financing with personalized guidance and expert advice.",
   },
   {
-    name: 'Erin Rehman',
-    title: 'Loan Advisor',
-    email: 'Erin@advancedmortgagellc.com',
-    phone: '240.401.3569',
-    nmls: 'NMLS ID: 2530618',
-    image: '/img/eg.jpg',
-    bio: 'Erin Rehman is a dedicated Loan Advisor committed to helping clients achieve their homeownership dreams. With a focus on personalized service, Erin guides borrowers through every step of the mortgage process.',
+    name: "Erin Rehman",
+    title: "Loan Advisor",
+    email: "Erin@advancedmortgagellc.com",
+    phone: "240.401.3569",
+    nmls: "NMLS ID: 2530618",
+    image: "/img/eg.jpg",
+    bio: "Erin Rehman is a dedicated Loan Advisor committed to helping clients achieve their homeownership dreams. With a focus on personalized service, Erin guides borrowers through every step of the mortgage process.",
   },
   {
-    name: 'Marie Estrada Sapalicio',
-    title: 'Loan Advisor',
-    email: 'marie@advancedmortgagellc.com',
-    phone: '240.793.0110',
-    nmls: 'NMLS ID: 460683',
-    image: '/img/im.jpg',
-    bio: 'Marie Estrada Sapalicio is a skilled Loan Advisor who brings expertise and compassion to every client interaction. She specializes in helping borrowers find the right mortgage solutions for their unique situations.',
+    name: "Marie Estrada Sapalicio",
+    title: "Loan Advisor",
+    email: "marie@advancedmortgagellc.com",
+    phone: "240.793.0110",
+    nmls: "NMLS ID: 460683",
+    image: "/img/im.jpg",
+    bio: "Marie Estrada Sapalicio is a skilled Loan Advisor who brings expertise and compassion to every client interaction. She specializes in helping borrowers find the right mortgage solutions for their unique situations.",
   },
-]
+];
 
 export default function AboutPage() {
   return (
@@ -73,9 +73,10 @@ export default function AboutPage() {
           <span className="text-primary"> home financing.</span>
         </h1>
         <p className="mt-8 max-w-2xl text-lg leading-8 text-muted-foreground">
-          We understand that buying a home in today's dynamic market can feel overwhelming.
-          At Advanced Mortgage LLC, we're here to guide you through every step of the journey,
-          offering personalized solutions and expert advice tailored to current trends.
+          We understand that buying a home in today's dynamic market can feel
+          overwhelming. At Advanced Mortgage LLC, we're here to guide you
+          through every step of the journey, offering personalized solutions and
+          expert advice tailored to current trends.
         </p>
       </section>
 
@@ -91,13 +92,15 @@ export default function AboutPage() {
             </h2>
             <div className="mt-6 space-y-4 text-muted-foreground">
               <p>
-                At Advanced Mortgage our Mission is to serve individuals and families with the
-                utmost integrity. Advanced Mortgage, NMLS ID: 1762428 / Charles M. Bucklin, NMLS ID: 460665.
+                At Advanced Mortgage our Mission is to serve individuals and
+                families with the utmost integrity. Advanced Mortgage, NMLS ID:
+                1762428 / Charles M. Bucklin, NMLS ID: 460665.
               </p>
               <p>
-                Financing a home in PA, DC, FL, MD, VA, & WV can be one of the biggest commitments
-                you will ever make – let Advanced Mortgage help guide you throughout the entire
-                loan process from application to closing and beyond.
+                Financing a home in PA, DC, FL, MD, VA, & WV can be one of the
+                biggest commitments you will ever make – let Advanced Mortgage
+                help guide you throughout the entire loan process from
+                application to closing and beyond.
               </p>
               <p className="text-sm text-muted-foreground/70">
                 Total finance charges may be higher over the life of the loan.
@@ -113,7 +116,7 @@ export default function AboutPage() {
               Licensed States
             </h3>
             <div className="mt-4 grid grid-cols-3 gap-3">
-              {['PA', 'CO', 'DC', 'FL', 'MD', 'VA', 'WV'].map((state) => (
+              {["PA", "CO", "DC", "FL", "MD", "VA", "WV"].map((state) => (
                 <span
                   key={state}
                   className="rounded-lg bg-primary/10 px-3 py-2 text-center font-semibold text-primary"
@@ -139,7 +142,10 @@ export default function AboutPage() {
                 </p>
                 <p className="flex items-center gap-2">
                   <MapPin className="size-4 text-primary" />
-                  <span>1777 Tamiami Trail Office 5 Suite 304, Port Charlotte, FL 33948</span>
+                  <span>
+                    1777 Tamiami Trail Office 5 Suite 304, Port Charlotte, FL
+                    33948
+                  </span>
                 </p>
               </div>
             </div>
@@ -160,8 +166,8 @@ export default function AboutPage() {
               Experts you can trust
             </h2>
             <p className="mt-4 max-w-2xl mx-auto text-muted-foreground">
-              Our team of dedicated professionals is here to guide you through every step
-              of your home financing journey.
+              Our team of dedicated professionals is here to guide you through
+              every step of your home financing journey.
             </p>
           </div>
 
@@ -182,8 +188,12 @@ export default function AboutPage() {
                   </div>
                   <div className="flex-1 min-w-0">
                     <h3 className="text-lg font-semibold">{member.name}</h3>
-                    <p className="text-sm font-medium text-primary">{member.title}</p>
-                    <p className="text-xs text-muted-foreground">{member.nmls}</p>
+                    <p className="text-sm font-medium text-primary">
+                      {member.title}
+                    </p>
+                    <p className="text-xs text-muted-foreground">
+                      {member.nmls}
+                    </p>
                   </div>
                 </div>
 
@@ -196,7 +206,7 @@ export default function AboutPage() {
                     {member.email}
                   </a>
                   <a
-                    href={`tel:${member.phone.replace(/\./g, '')}`}
+                    href={`tel:${member.phone.replace(/\./g, "")}`}
                     className="flex items-center gap-2 text-muted-foreground hover:text-primary transition-colors"
                   >
                     <Phone className="size-4 text-primary" />
@@ -204,7 +214,7 @@ export default function AboutPage() {
                   </a>
                   {member.phone2 && (
                     <a
-                      href={`tel:${member.phone2.replace(/\./g, '')}`}
+                      href={`tel:${member.phone2.replace(/\./g, "")}`}
                       className="flex items-center gap-2 text-muted-foreground hover:text-primary transition-colors ml-6"
                     >
                       <Phone className="size-4 text-primary/70" />
@@ -226,7 +236,7 @@ export default function AboutPage() {
 
       {/* CTA Section */}
       <section className="mx-auto max-w-7xl px-5 py-16 lg:px-8 lg:py-24">
-        <div className="rounded-3xl bg-gradient-to-r from-[#6507E9] to-[#6507E9] p-8 sm:p-12 text-center">
+        <div className="rounded-3xl bg-gradient-to-r from-[#0066B1] to-[#0066B1] p-8 sm:p-12 text-center">
           <h2 className="text-3xl font-bold tracking-tight text-white sm:text-4xl">
             Ready to start your journey?
           </h2>
@@ -236,7 +246,7 @@ export default function AboutPage() {
           <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
             <Link
               href="/contact"
-              className="rounded-full bg-white px-8 py-3.5 font-semibold text-[#6507E9] transition-all hover:scale-105 hover:bg-white/90"
+              className="rounded-full bg-white px-8 py-3.5 font-semibold text-[#0066B1] transition-all hover:scale-105 hover:bg-white/90"
             >
               Apply Now
             </Link>
@@ -250,5 +260,5 @@ export default function AboutPage() {
         </div>
       </section>
     </main>
-  )
+  );
 }
