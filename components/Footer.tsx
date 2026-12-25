@@ -140,7 +140,7 @@ export function Footer() {
         </div>
       </div>
       <div className="mx-auto flex max-w-7xl flex-col gap-3 border-t border-border px-5 py-6 text-xs text-white sm:flex-row sm:items-center sm:justify-between lg:px-8">
-        <span>© Northstar Studio. All rights reserved.</span>
+        <span>© Studio. All rights reserved.</span>
         <span>
           Built for what&apos;s next{" "}
           <ArrowUpRight className="ml-1 inline size-3 text-primary" />
