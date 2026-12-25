@@ -24,7 +24,7 @@ export function Footer() {
           </Link>
 
           <p className="mt-5  max-w-xs text-sm leading-6 text-white">
-            Digital experiences for companies with somewhere meaningful to go.
+            Advanced Mortgage LLC.
           </p>
         </div>
         <div>

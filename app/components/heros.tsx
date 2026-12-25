@@ -37,7 +37,7 @@ function Heros() {
                 </button>
               </Link>
               <button className="flex items-center gap-2 text-sm font-bold uppercase tracking-wide text-white transition-all hover:scale-105 hover:text-[#63F807]/90">
-                <Link href="/contact">
+                <Link href="https://1762428.my1003app.com/460665/register" target="_blank">
                   Begin Application
                   <span aria-hidden>&rarr;</span>
                 </Link>

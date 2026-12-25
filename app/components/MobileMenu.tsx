@@ -126,7 +126,7 @@ export function MobileMenu({ open, onClose }: MobileMenuProps) {
         </Link>
 
         <Link
-          href="/contact"
+          href="https://1762428.my1003app.com/460665/register"
           onClick={onClose}
           className="mt-4 rounded-full bg-primary px-4 py-3 text-center font-semibold text-primary-foreground transition hover:brightness-110"
         >

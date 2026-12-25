@@ -92,7 +92,7 @@ export function Navbar() {
                   <p className="px-3 py-2 text-xs uppercase tracking-widest text-muted-foreground">
                     Mortgage options
                   </p>
-                  {loanPrograms.slice(0, 8).map((program) => (
+                  {loanPrograms.slice(0, 9).map((program) => (
                     <Link
                       key={program.slug}
                       href={`/loan-programs/${program.slug}`}

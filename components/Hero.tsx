@@ -60,7 +60,9 @@ export function Hero() {
           through every step of the journey.
         </p>
         <div className="mt-10 flex flex-wrap gap-3">
-          <Button href="/contact">Apply Now</Button>
+          <Button href="https://1762428.my1003app.com/460665/register" target="_blank">
+            Apply Now
+          </Button>
           <Button href="/loan-programs" variant="outline">
             View Loan Programs
           </Button>
@@ -94,7 +96,7 @@ export function Hero() {
           business. Since opening Advanced Mortgage LLC, Mr. Bucklin has earned
           many awards and is now licensed in{" "}
           <span className="font-medium text-primary">
-            PA, CO, DC, FL, MD, VA, and WV
+            MD, VA, DC, PA, DE, FL, & WV
           </span>
           . Mr. Bucklin enjoys spending time with his family, travelling, and
           being outdoors.

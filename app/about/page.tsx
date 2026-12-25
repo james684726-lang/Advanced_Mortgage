@@ -6,13 +6,7 @@ import { Hero } from "@/components/Hero";
 import LoanPrograms from "../components/LoanPrograms";
 // import LoanPrograms from '@/components/LoanPrograms'
 import {
-  Home,
-  TrendingUp,
-  RefreshCw,
-  Shield,
-  Award,
-  Building2,
-  Landmark,
+  
   ArrowUpRight,
 } from "lucide-react";
 
@@ -97,7 +91,7 @@ export default function AboutPage() {
                 1762428 / Charles M. Bucklin, NMLS ID: 460665.
               </p>
               <p>
-                Financing a home in PA, DC, FL, MD, VA, & WV can be one of the
+                Financing a home in MD, VA, DC, PA, DE, FL, & WV can be one of the
                 biggest commitments you will ever make – let Advanced Mortgage
                 help guide you throughout the entire loan process from
                 application to closing and beyond.
@@ -106,7 +100,7 @@ export default function AboutPage() {
                 Total finance charges may be higher over the life of the loan.
               </p>
             </div>
-            <Button href="/contact" className="mt-6 self-start">
+            <Button href="https://1762428.my1003app.com/460665/register" className="mt-6 self-start">
               Apply Now <ArrowUpRight className="ml-1 size-4" />
             </Button>
           </div>
@@ -116,7 +110,7 @@ export default function AboutPage() {
               Licensed States
             </h3>
             <div className="mt-4 grid grid-cols-3 gap-3">
-              {["PA", "CO", "DC", "FL", "MD", "VA", "WV"].map((state) => (
+              {["PA","DE","CO", "DC", "FL", "MD", "VA", "WV"].map((state) => (
                 <span
                   key={state}
                   className="rounded-lg bg-primary/10 px-3 py-2 text-center font-semibold text-primary"
@@ -245,7 +239,7 @@ export default function AboutPage() {
           </p>
           <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
             <Link
-              href="/contact"
+              href="https://1762428.my1003app.com/460665/register"
               className="rounded-full bg-white px-8 py-3.5 font-semibold text-[#0066B1] transition-all hover:scale-105 hover:bg-white/90"
             >
               Apply Now

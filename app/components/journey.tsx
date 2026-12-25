@@ -14,7 +14,7 @@ function Journey() {
           </p>
           <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
             <Link
-              href="/contact"
+              href="https://1762428.my1003app.com/460665/register"
               className="rounded-full bg-white px-8 py-3.5 font-semibold text-[#0066B1] transition-all hover:scale-105 hover:bg-[white]/90"
             >
               Apply Now
