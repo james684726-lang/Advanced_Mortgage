@@ -23,9 +23,6 @@ export function Footer() {
             </div>
           </Link>
 
-          <p className="mt-5  max-w-xs text-sm leading-6 text-white">
-            Advanced Mortgage LLC.
-          </p>
         </div>
         <div>
           <h3 className="mb-5 text-sm font-semibold">Explore</h3>
@@ -139,13 +136,7 @@ export function Footer() {
           </div>
         </div>
       </div>
-      <div className="mx-auto flex max-w-7xl flex-col gap-3 border-t border-border px-5 py-6 text-xs text-white sm:flex-row sm:items-center sm:justify-between lg:px-8">
-        <span>© Studio. All rights reserved.</span>
-        <span>
-          Built for what&apos;s next{" "}
-          <ArrowUpRight className="ml-1 inline size-3 text-primary" />
-        </span>
-      </div>
+      
     </footer>
   );
 }
