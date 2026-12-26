@@ -353,7 +353,7 @@ export function programSteps(program: LoanProgram): LoanProgramStep[] {
 
 export function programTestimonial(program: LoanProgram): LoanProgramTestimonial {
   return {
-    name: 'A Cornerstone client',
+    name: '',
     text: `The ${program.shortTitle} conversation was clear, personal, and much easier than we expected.`,
   }
 }
