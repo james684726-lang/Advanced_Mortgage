@@ -141,7 +141,6 @@ export default async function LoanProgramPage({
         <div className="mx-auto flex max-w-7xl flex-col gap-8 lg:flex-row lg:items-center lg:justify-between">
           <div>
             <p className="text-lg font-medium">“{testimonial.text}”</p>
-            <span className="mt-3 block text-sm opacity-70">{testimonial.name}</span>
           </div>
           <Link
             href="/contact"
