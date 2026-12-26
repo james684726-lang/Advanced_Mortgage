@@ -13,5 +13,5 @@ export const services = [
   { slug: 'usda-loans', name: 'USDA Loans', short: 'Search strategies that turn attention into durable growth.' },
   { slug: 'rehab-loans', name: 'Rehab Loans', short: 'High-performance digital products engineered to convert.' },
   { slug: 'non-qm-loans', name: 'Non-QM Loans', short: 'High-performance digital products engineered to convert.' },
-  { slug: 'arm-loans', name: 'Adjustable-Rate (ARM) Loans', short: 'High-performance digital products engineered to convert.' }
+  { slug: 'adjustable-rate-arm-loans', name: 'Adjustable-Rate (ARM) Loans', short: 'High-performance digital products engineered to convert.' }
 ] as const
