@@ -137,7 +137,7 @@ export default async function LoanProgramPage({
         </div>
       </section>
 
-      <section className="border-y m-4 rounded-2xl border-border bg-primary px-5 py-16 text-primary-foreground lg:px-8">
+      <section className="border-y my-4 rounded-2xl border-border bg-primary px-5 py-16 text-primary-foreground lg:px-8">
         <div className="mx-auto flex max-w-7xl flex-col gap-8 lg:flex-row lg:items-center lg:justify-between">
           <div>
             <p className="text-lg font-medium">“{testimonial.text}”</p>
